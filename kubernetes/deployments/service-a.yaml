@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: service-a
-          image: self-healing-service-a:v1
+          image: self-healing-service-a:v2
           imagePullPolicy: IfNotPresent
 
           ports:

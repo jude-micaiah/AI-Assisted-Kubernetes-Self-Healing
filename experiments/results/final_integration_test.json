@@ -1,0 +1,61 @@
+{
+  "started": "2026-12-08T19:32:46.663763+00:00",
+  "mode": "real_restart_opt_in",
+  "note": "StubModel exercises controller decisions; does not measure real Isolation Forest detection accuracy.",
+  "results": [
+    {
+      "check": "Idle traffic safety",
+      "status": "PASS",
+      "detail": "idle does not trigger remediation"
+    },
+    {
+      "check": "Unavailable target safety",
+      "status": "PASS",
+      "detail": "target-down alert without restart"
+    },
+    {
+      "check": "Anomaly without server errors",
+      "status": "PASS",
+      "detail": "simulated AI anomaly alone does not restart"
+    },
+    {
+      "check": "Anomaly with server errors",
+      "status": "PASS",
+      "detail": "simulated anomaly + HTTP 5xx is remediation candidate"
+    },
+    {
+      "check": "Remediation permission safeguards",
+      "status": "PASS",
+      "detail": "dry-run and explicit permission gate verified"
+    },
+    {
+      "check": "Three-observation orchestration",
+      "status": "PASS",
+      "detail": "three simulated qualifying observations -> exactly one dry-run action"
+    },
+    {
+      "check": "Live Prometheus connectivity",
+      "status": "PASS",
+      "detail": {
+        "up": 1.0,
+        "request_rate": 0.0,
+        "error_rate": 0.0
+      }
+    },
+    {
+      "check": "Live Kubernetes deployment health",
+      "status": "PASS",
+      "detail": "default/service-a: 1 available replica(s)"
+    },
+    {
+      "check": "Real rolling restart and recovery",
+      "status": "PASS",
+      "detail": "rolling restart completed; 1/1 replicas ready"
+    }
+  ],
+  "summary": {
+    "PASS": 9,
+    "FAIL": 0,
+    "SKIP": 0
+  }
+}
