@@ -23,3 +23,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Extracted installation package
+self_healing_completion_package/
