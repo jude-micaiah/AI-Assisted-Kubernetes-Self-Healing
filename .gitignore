@@ -26,3 +26,9 @@ Thumbs.db
 
 # Extracted installation package
 self_healing_completion_package/
+
+# Python testing artifacts
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
